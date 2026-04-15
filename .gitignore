@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+.env
+*.pth
+*.ckpt
+*.png
+*.zip
+outputs/
+.venv/
+*.csv
+data_path/
+data_raw/
+*pt
+weights_path/
